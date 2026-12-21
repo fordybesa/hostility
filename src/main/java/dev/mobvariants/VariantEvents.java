@@ -202,7 +202,6 @@ public final class VariantEvents {
 		}
 		double strength = num(ability, "strength", 0.9);
 		mob.setDeltaMovement(dx / horizontal * strength, num(ability, "height", 0.45), dz / horizontal * strength);
-		mob.hasImpulse = true;
 		return true;
 	}
 
