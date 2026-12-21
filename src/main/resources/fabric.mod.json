@@ -2,9 +2,9 @@
 	"schemaVersion": 1,
 	"id": "mobvariants",
 	"version": "${version}",
-	"name": "Mob Variants",
+	"name": "Hostile Mob Variants",
 	"description": "Biome-based variants with unique behaviour for hostile mobs, in the spirit of Spider Overhaul.",
-	"authors": ["You"],
+	"authors": ["fordybesa"],
 	"license": "MIT",
 	"environment": "*",
 	"entrypoints": {
