@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "mobvariants",
+	"version": "${version}",
+	"name": "Mob Variants",
+	"description": "Biome-based variants with unique behaviour for hostile mobs, in the spirit of Spider Overhaul.",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.mobvariants.MobVariants"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
